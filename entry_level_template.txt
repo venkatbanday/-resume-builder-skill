@@ -1,0 +1,157 @@
+# [FULL NAME]
+
+**[City, State]** | **[Email]** | **[Phone]** | **[LinkedIn URL]** | **[GitHub/Portfolio URL]**
+
+---
+
+## EDUCATION
+
+**[Degree Name]** | [Major/Field of Study]  
+[University Name] | [City, State] | [Expected/Actual Graduation Month Year]  
+**GPA**: [X.XX/4.0] *[Only include if 3.5+]*  
+**Relevant Coursework**: [Course 1], [Course 2], [Course 3], [Course 4], [Course 5]  
+**Honors/Awards**: [Dean's List], [Scholarship Name], [Academic Honor]
+
+---
+
+## TECHNICAL SKILLS
+
+**Programming Languages**: [Language 1], [Language 2], [Language 3], [Language 4]
+
+**Web Technologies**: [Framework 1], [Framework 2], [Library 1], HTML/CSS
+
+**Tools & Platforms**: [Git], [Tool 1], [Tool 2], [IDE], [Cloud Platform]
+
+**Databases**: [Database 1], [Database 2]
+
+**Concepts**: [Data Structures], [Algorithms], [OOP], [Agile], [Version Control]
+
+---
+
+## PROJECTS
+
+**[Project Name 1]** | [GitHub Link]  
+*[Technology Stack: React, Node.js, MongoDB]*  
+*[Month Year] - [Month Year]*
+
+- [Description of project purpose and your specific role/contribution]
+- [Technical achievement - e.g., "Implemented RESTful API with 10+ endpoints serving JSON data"]
+- [Feature or functionality - e.g., "Built responsive UI with React supporting mobile and desktop views"]
+- [Impact or learning outcome - e.g., "Deployed to Heroku with 100+ active users"]
+
+**[Project Name 2]** | [GitHub Link or Demo Link]  
+*[Technology Stack: Python, Flask, PostgreSQL]*  
+*[Month Year] - [Month Year]*
+
+- [Project description and your contribution]
+- [Key technical implementation detail]
+- [Result or outcome - users, performance metric, or skill gained]
+
+**[Project Name 3]** | [GitHub Link]  
+*[Technology Stack: Java, Spring Boot, MySQL]*  
+*[Month Year] - [Month Year]*
+
+- [Project overview and your role - especially if group project, clarify your contribution]
+- [Technical challenge solved or feature implemented]
+- [Outcome or achievement]
+
+---
+
+## EXPERIENCE
+
+### [Job Title - e.g., Software Engineering Intern] | [Company Name]
+*[Month Year] - [Month Year] | [City, State or Remote]*
+
+- [Quantified achievement showing impact - e.g., "Developed feature used by 50,000+ users"]
+- [Technical contribution - e.g., "Wrote unit tests achieving 80% code coverage for new modules"]
+- [Learning or collaboration achievement - e.g., "Collaborated with senior engineers in code reviews and sprint planning"]
+- [Any measurable outcome or recognition]
+
+### [Previous Role - e.g., Research Assistant, Teaching Assistant] | [Organization]
+*[Month Year] - [Month Year] | [City, State]*
+
+- [Relevant technical or analytical work]
+- [Transferable skills - communication, teamwork, problem-solving]
+- [Achievement or impact in the role]
+
+### [Campus Involvement or Part-time Work] | [Organization]
+*[Month Year] - [Month Year] | [City, State]*
+
+- [Leadership experience or relevant skills - only include if adds value]
+- [Focus on transferable skills for tech roles]
+
+---
+
+## LEADERSHIP & ACTIVITIES
+
+**[Role, e.g., President]** | [Organization Name, e.g., Computer Science Club]  
+*[Month Year] - [Month Year]*
+
+- [Leadership achievement with quantified impact - e.g., "Organized 5 technical workshops attended by 200+ students"]
+- [Relevant skill development - event planning, team coordination, technical presentations]
+
+**[Role]** | [Organization or Activity]  
+*[Month Year] - [Month Year]*
+
+- [Contribution and impact]
+- [Skills developed relevant to target role]
+
+---
+
+## CERTIFICATIONS (Optional)
+
+- **[Certification Name]** | [Platform, e.g., Coursera, AWS] | [Month Year]
+- **[Certification Name]** | [Platform] | [Month Year]
+
+---
+
+## ADDITIONAL INFORMATION
+
+**Languages**: [Language 1] (Native/Fluent), [Language 2] (Conversational)
+
+**Hackathons**: [Hackathon Name] - [Achievement or project built] | [Year]
+
+**Volunteer Work**: [Organization] - [Brief description of technical or leadership contribution] | [Year]
+
+---
+
+## ENTRY-LEVEL RESUME TIPS
+
+**What to Emphasize**:
+1. **Education First**: Since you have limited work experience, lead with education
+2. **Projects Matter**: Showcase 3-4 substantial projects that demonstrate real skills
+3. **Quantify Everything**: Even in projects - users, performance, lines of code, features
+4. **Relevant Coursework**: Helps if you lack direct work experience in target area
+5. **Transferable Skills**: Highlight problem-solving, teamwork, communication from any experience
+
+**How to Stand Out**:
+- **GitHub Profile**: Active, well-documented repositories with README files
+- **Live Demos**: Deploy projects so recruiters can see them in action
+- **Code Quality**: Clean, commented code shows professionalism
+- **Continuous Learning**: Certifications, online courses, hackathons
+- **Contribution**: Open source contributions or technical blog posts
+
+**Common Mistakes to Avoid**:
+- ❌ Listing every class assignment as a "project"
+- ❌ Including irrelevant part-time work without framing transferable skills
+- ❌ Using vague descriptions like "worked with a team"
+- ❌ Neglecting to include links to GitHub or live demos
+- ❌ Focusing on responsibilities instead of achievements
+
+**Project vs. Experience Decision**:
+- **Projects Section**: Academic projects, personal projects, hackathons
+- **Experience Section**: Internships, co-ops, research positions, TA roles
+- **Both**: If you contributed code to actual production systems during internship
+
+**Tailoring for Different Roles**:
+- **Frontend**: Emphasize UI/UX projects, responsive design, modern frameworks
+- **Backend**: Highlight API development, databases, system design projects
+- **Full-Stack**: Balance both with end-to-end projects
+- **Data/ML**: Feature data analysis projects, machine learning models, visualizations
+
+**Keywords for ATS** (incorporate naturally):
+- Programming languages from job description
+- Specific frameworks and tools mentioned
+- Methodologies (Agile, Git, CI/CD)
+- Soft skills (teamwork, problem-solving, communication)
+- Academic achievements if strong (GPA, honors, awards)

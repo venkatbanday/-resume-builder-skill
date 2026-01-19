@@ -1,0 +1,261 @@
+# Resume Builder Skill
+
+## Description
+
+An intelligent resume creation and optimization skill that helps users craft compelling, ATS-friendly resumes tailored to specific industries and roles. This skill analyzes experience, quantifies achievements, and generates professional resumes in multiple formats.
+
+## Capabilities
+
+- **Multi-format Resume Generation**: Create resumes in ATS-friendly, creative, executive, academic, and technical formats
+- **Achievement Quantification**: Transform vague responsibilities into measurable achievements with impact metrics
+- **Skills Analysis**: Organize and categorize technical and soft skills with proficiency levels
+- **Industry Customization**: Tailor content, keywords, and structure for specific industries and roles
+- **ATS Optimization**: Ensure resumes pass Applicant Tracking Systems with proper formatting and keywords
+- **Gap Analysis**: Identify missing elements and suggest improvements
+- **Multiple Export Formats**: Generate in Markdown, PDF-ready format, and plain text
+
+## Usage Instructions
+
+### Basic Resume Creation
+
+To create a new resume:
+1. Provide your basic information (name, contact, location)
+2. Share your work experience (companies, roles, dates, responsibilities)
+3. List your education, skills, and certifications
+4. Specify your target role or industry
+5. Choose your preferred resume format
+
+### Resume Optimization
+
+To optimize an existing resume:
+1. Share your current resume (paste text or upload file)
+2. Specify the job description or target role
+3. Request specific improvements (ATS optimization, achievement focus, etc.)
+
+### Skills Assessment
+
+To analyze and organize your skills:
+1. List your technical skills, tools, and technologies
+2. Describe your soft skills and competencies
+3. Receive categorized skills with proficiency recommendations
+
+## Interaction Patterns
+
+### Starting a New Resume
+
+**User**: "Help me create a resume for a software engineer position"
+
+**Claude**: I'll help you create a compelling software engineer resume. Let me gather the key information:
+
+1. **Contact Information**
+   - Full name
+   - Email address
+   - Phone number
+   - Location (city, state)
+   - LinkedIn/GitHub (optional)
+
+2. **Professional Summary**
+   - Years of experience
+   - Key technical expertise
+   - Notable achievements or specializations
+
+3. **Work Experience**
+   For each role, please provide:
+   - Company name and dates
+   - Job title
+   - Key responsibilities and projects
+   - Technologies used
+   - Measurable achievements
+
+Let's start with your contact information and professional background.
+
+### Optimizing Achievements
+
+**User**: "I was responsible for managing the database"
+
+**Claude**: Let me help you transform that into a quantified achievement. Can you tell me:
+- What type of database? (PostgreSQL, MongoDB, etc.)
+- How large was it? (records, data volume, users)
+- What improvements did you make? (performance, reliability, cost)
+- What was the business impact?
+
+For example, instead of "managed database," we could say:
+- "Optimized PostgreSQL database serving 10M+ records, reducing query time by 40% and improving application response time for 50,000 daily active users"
+
+### Format Selection
+
+**User**: "Which format should I use?"
+
+**Claude**: I recommend choosing based on your industry and experience level:
+
+**ATS-Friendly Format** (Recommended for most applications)
+- Clean, simple layout optimized for Applicant Tracking Systems
+- Standard sections with clear headers
+- Minimal formatting, maximum compatibility
+- Best for: Corporate roles, online applications, large companies
+
+**Creative Format**
+- Visual elements, subtle design touches
+- Skills bars, icons, or color accents
+- Best for: Design, marketing, creative industries
+
+**Executive Format**
+- Leadership-focused structure
+- Board positions, advisory roles
+- Strategic achievements emphasis
+- Best for: C-level, senior management positions
+
+**Technical/Academic Format**
+- Publications, research, patents
+- Technical skills matrix
+- Conference presentations
+- Best for: Researchers, academics, senior engineers
+
+Which industry or role are you targeting?
+
+## Input Requirements
+
+### Minimum Required Information
+- Full name and contact information
+- At least one work experience entry OR education entry
+- Target role or industry
+
+### Recommended Information
+- 2-3 recent work experiences with specific achievements
+- Education details (degree, institution, graduation date)
+- 5-10 relevant skills
+- Certifications or notable projects
+- Professional summary or objective
+
+### Optional Enhancements
+- Portfolio links or publications
+- Languages spoken
+- Volunteer work or leadership
+- Awards and recognition
+- Professional affiliations
+
+## Output Formats
+
+### Standard Resume Output
+```markdown
+# [Full Name]
+[Location] | [Email] | [Phone] | [LinkedIn]
+
+## Professional Summary
+[2-3 sentence summary highlighting experience, expertise, and value proposition]
+
+## Professional Experience
+
+### [Job Title] | [Company Name]
+*[Start Date] - [End Date] | [Location]*
+
+- [Quantified achievement with impact metrics]
+- [Quantified achievement with impact metrics]
+- [Quantified achievement with impact metrics]
+
+## Skills
+**Technical:** [Skill 1] | [Skill 2] | [Skill 3]
+**Tools:** [Tool 1] | [Tool 2] | [Tool 3]
+
+## Education
+**[Degree]** | [Institution] | [Graduation Date]
+```
+
+### ATS-Optimized Format
+Plain text with clear section headers, no special characters, standard formatting
+
+### Skills Matrix
+Categorized skills with proficiency indicators and years of experience
+
+## Best Practices
+
+### Achievement Quantification
+- Use numbers, percentages, and dollar amounts
+- Include scope (team size, users affected, data volume)
+- Highlight business impact (revenue, cost savings, efficiency)
+- Use action verbs (led, implemented, optimized, achieved)
+
+### ATS Optimization
+- Use standard section headers (Experience, Education, Skills)
+- Include relevant keywords from job description
+- Avoid tables, columns, headers/footers
+- Use standard fonts and simple formatting
+- Save as .docx or PDF (check job posting requirements)
+
+### Content Strategy
+- Lead with strongest, most relevant experiences
+- Tailor content to target role
+- Keep to 1-2 pages (1 for <10 years experience)
+- Prioritize recent and relevant information
+- Use consistent formatting and tense
+
+## Common Pitfalls to Avoid
+
+❌ Vague responsibilities without outcomes
+✅ Specific achievements with measurable impact
+
+❌ "Responsible for customer service"
+✅ "Resolved 95% of customer issues on first contact, improving satisfaction scores from 3.2 to 4.7/5.0"
+
+❌ Listing every technology ever used
+✅ Highlighting relevant, current skills with proficiency levels
+
+❌ Dense paragraphs of text
+✅ Concise bullet points with clear structure
+
+❌ Objective statements about what you want
+✅ Professional summary about what you offer
+
+## Advanced Features
+
+### Gap Year Explanation
+Provide context for employment gaps in a positive, brief manner
+
+### Career Change Support
+Emphasize transferable skills and relevant projects for career transitions
+
+### Industry-Specific Keywords
+Automatically incorporate industry-standard terminology and required skills
+
+### Multi-Version Management
+Create tailored versions for different role types or industries
+
+## Examples
+
+See the `/examples` directory for:
+- Software Engineer resume (ATS-friendly)
+- Marketing Manager resume (Creative)
+- Product Manager resume (Hybrid)
+- Recent Graduate resume (Entry-level)
+- Executive resume (C-level)
+
+## Customization
+
+You can customize this skill by:
+- Adding industry-specific templates
+- Incorporating company-specific requirements
+- Creating custom achievement frameworks
+- Building role-specific keyword libraries
+
+## Limitations
+
+- Does not verify factual accuracy of provided information
+- Cannot access external job postings directly (user must provide)
+- Design elements are text-based; professional design software needed for visual formats
+- Cannot guarantee ATS compatibility for all systems
+
+## Tips for Best Results
+
+1. **Be Specific**: Provide detailed information about your achievements
+2. **Quantify Everything**: Numbers make achievements credible and impressive
+3. **Match the Role**: Share the job description for targeted optimization
+4. **Iterate**: Review and refine the resume through multiple passes
+5. **Proofread**: Always review the final output for accuracy and tone
+
+## Version
+
+1.0.0 - Initial release
+
+## License
+
+MIT License - Feel free to use and modify for your needs

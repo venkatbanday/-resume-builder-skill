@@ -1,0 +1,142 @@
+# [FULL NAME]
+
+**[City, State]** | **[Email]** | **[Phone]** | **[LinkedIn URL]** | **[GitHub/Portfolio URL]**
+
+---
+
+## PROFESSIONAL SUMMARY
+
+[2-3 sentence summary highlighting your experience level, key expertise, and unique value proposition. Include years of experience, primary technical skills or domain expertise, and notable achievements or specializations.]
+
+---
+
+## PROFESSIONAL EXPERIENCE
+
+### [Job Title] | [Company Name]
+*[Month Year] - [Month Year] or Present | [City, State or Remote]*
+
+- [Quantified achievement demonstrating impact - include metrics like revenue, cost savings, efficiency improvements, or user growth]
+- [Project-based achievement highlighting technical skills, scope, and business outcome]
+- [Leadership or collaboration achievement showing team impact, stakeholder management, or cross-functional work]
+- [Process improvement or innovation achievement with measurable results]
+- [Additional achievement relevant to target role - keep to 4-6 bullets per position]
+
+**Key Technologies/Skills**: [Technology 1], [Technology 2], [Technology 3], [Methodology]
+
+### [Job Title] | [Company Name]
+*[Month Year] - [Month Year] | [City, State or Remote]*
+
+- [Quantified achievement with specific metrics and business impact]
+- [Achievement demonstrating growth in responsibility or skill]
+- [Technical or strategic contribution with measurable outcome]
+- [Relevant project or initiative that aligns with target role]
+
+**Key Technologies/Skills**: [Technology 1], [Technology 2], [Technology 3]
+
+### [Job Title] | [Company Name]
+*[Month Year] - [Month Year] | [City, State or Remote]*
+
+- [Earlier career achievements can be more concise - 2-3 bullets]
+- [Focus on progression and relevant skills]
+- [Include only if adding value for target role]
+
+---
+
+## TECHNICAL SKILLS
+
+**Programming Languages**: [Language 1], [Language 2], [Language 3], [Language 4]
+
+**Frameworks & Libraries**: [Framework 1], [Framework 2], [Framework 3], [Framework 4]
+
+**Tools & Platforms**: [Tool 1], [Tool 2], [Tool 3], [Platform 1], [Platform 2]
+
+**Databases**: [Database 1], [Database 2], [Database 3]
+
+**Cloud & DevOps**: [AWS/Azure/GCP], [Docker], [Kubernetes], [CI/CD Tools]
+
+**Methodologies**: [Agile], [Scrum], [TDD], [Other relevant methodologies]
+
+---
+
+## EDUCATION
+
+**[Degree Name]** | [Major/Field of Study]  
+[University Name] | [City, State] | [Graduation Month Year]  
+*[Honors/GPA if strong: e.g., "Magna Cum Laude" or "GPA: 3.8/4.0"]*  
+*[Relevant coursework if applicable: "Relevant Coursework: Data Structures, Machine Learning, Distributed Systems"]*
+
+---
+
+## CERTIFICATIONS
+
+- **[Certification Name]** | [Issuing Organization] | [Month Year]
+- **[Certification Name]** | [Issuing Organization] | [Month Year]
+
+---
+
+## PROJECTS (Optional - especially valuable for recent graduates)
+
+**[Project Name]** | [GitHub Link if applicable]  
+*[Technology Stack Used]*
+
+- [Brief description of project purpose and your role]
+- [Key technical achievement or feature implemented]
+- [Impact or outcome - users, performance, learning outcome]
+
+---
+
+## AWARDS & RECOGNITION (Optional)
+
+- **[Award Name]** | [Organization] | [Year] - [Brief description of achievement]
+- **[Award Name]** | [Organization] | [Year] - [Brief description]
+
+---
+
+## ADDITIONAL INFORMATION (Optional)
+
+**Languages**: [Language 1] (Native), [Language 2] (Fluent), [Language 3] (Conversational)
+
+**Publications**: [Title] | [Publication/Conference] | [Year] - [Brief description if relevant]
+
+**Professional Affiliations**: [Organization 1], [Organization 2]
+
+---
+
+## ATS OPTIMIZATION NOTES
+
+✅ **Do's for this template**:
+- Use standard section headers (Professional Experience, Education, Skills)
+- Keep formatting simple - no tables, text boxes, or columns
+- Use standard bullet points (•, -, or *)
+- Include relevant keywords from job description naturally
+- Save as .docx or PDF (check job posting requirements)
+- Use standard fonts (Arial, Calibri, Times New Roman, 10-12pt)
+- Ensure consistent date formatting (MM/YYYY)
+
+❌ **Don'ts**:
+- Don't use headers, footers, or page numbers
+- Don't use images, graphics, or logos
+- Don't use special characters or symbols
+- Don't use text boxes or columns
+- Don't abbreviate months inconsistently
+- Don't use fancy fonts or excessive formatting
+
+## CUSTOMIZATION GUIDANCE
+
+**For Different Experience Levels**:
+- **0-3 years**: Emphasize education, projects, internships, relevant coursework
+- **3-7 years**: Balance technical depth with growing leadership/impact
+- **7-15 years**: Focus on leadership, business impact, strategic initiatives
+- **15+ years**: Emphasize executive leadership, vision, major transformations
+
+**For Different Roles**:
+- **Technical IC roles**: Deep technical skills, specific technologies, complex problem-solving
+- **Leadership roles**: Team building, mentorship, strategic planning, stakeholder management
+- **Hybrid roles**: Balance technical credibility with business/people impact
+
+**Keyword Optimization**:
+Extract keywords from the job description and incorporate naturally:
+- Required technical skills and tools
+- Methodologies and frameworks
+- Industry-specific terminology
+- Soft skills and competencies

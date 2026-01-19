@@ -1,0 +1,114 @@
+# Sarah Chen
+
+**San Francisco, CA** | **sarah.chen@email.com** | **415-555-0123** | **linkedin.com/in/sarahchen** | **github.com/sarahchen**
+
+---
+
+## PROFESSIONAL SUMMARY
+
+Full-stack software engineer with 5+ years of experience building scalable web applications and distributed systems. Expert in React, Node.js, and AWS with a proven track record of delivering high-impact features that improve user experience and drive business growth. Passionate about clean code, mentorship, and solving complex technical challenges.
+
+---
+
+## PROFESSIONAL EXPERIENCE
+
+### Senior Software Engineer | TechCorp Inc.
+*January 2022 - Present | San Francisco, CA*
+
+- Architected and led development of microservices-based payment processing system handling $50M+ in monthly transactions with 99.99% uptime, reducing payment failures by 35%
+- Optimized database queries and implemented Redis caching layer, improving API response time by 60% (from 800ms to 320ms average) and supporting 3x traffic growth
+- Mentored team of 4 junior engineers through code reviews and pair programming, improving code quality scores by 40% and reducing production bugs by 28%
+- Designed and implemented feature flag system enabling safe deployment of 50+ features to 2M+ users with A/B testing capabilities, increasing deployment frequency from weekly to daily
+- Led migration from monolithic architecture to microservices, reducing build times by 75% and enabling independent team deployments
+
+**Key Technologies**: React, TypeScript, Node.js, PostgreSQL, Redis, AWS (Lambda, ECS, RDS), Docker, Kubernetes, GraphQL
+
+### Software Engineer | StartupXYZ
+*June 2019 - December 2021 | Remote*
+
+- Built customer-facing dashboard using React and D3.js, serving 50,000+ daily active users and increasing user engagement by 45%
+- Developed RESTful API backend with Node.js and Express, processing 10M+ requests daily with average latency under 100ms
+- Implemented automated testing pipeline using Jest and Cypress, achieving 85% code coverage and reducing regression bugs by 60%
+- Collaborated with product team to redesign onboarding flow, increasing conversion rate from 12% to 23% and adding 5,000+ new users monthly
+- Optimized CI/CD pipeline, reducing deployment time from 45 minutes to 8 minutes and enabling 15+ deployments per week
+
+**Key Technologies**: React, JavaScript, Node.js, Express, MongoDB, AWS (S3, EC2, CloudFront), Jenkins, Jest, Cypress
+
+### Junior Software Engineer | FinancialServices Co.
+*July 2017 - May 2019 | New York, NY*
+
+- Developed internal data analytics tool used by 200+ employees, automating 20+ hours of manual reporting work weekly
+- Contributed to core banking platform serving 100,000+ customers, implementing features for account management and transactions
+- Participated in Agile ceremonies and collaborated with cross-functional teams to deliver quarterly product releases
+
+**Key Technologies**: Java, Spring Boot, MySQL, Angular, Git, JIRA
+
+---
+
+## TECHNICAL SKILLS
+
+**Programming Languages**: JavaScript/TypeScript, Python, Java, SQL, HTML/CSS
+
+**Frontend**: React, Redux, Next.js, Vue.js, Tailwind CSS, Webpack, D3.js
+
+**Backend**: Node.js, Express, Django, Spring Boot, GraphQL, REST APIs
+
+**Databases**: PostgreSQL, MongoDB, Redis, MySQL, DynamoDB
+
+**Cloud & DevOps**: AWS (Lambda, ECS, S3, RDS, CloudFront), Docker, Kubernetes, Terraform, CI/CD (Jenkins, GitHub Actions)
+
+**Testing**: Jest, Cypress, React Testing Library, Mocha, Selenium
+
+**Tools**: Git, JIRA, Confluence, Datadog, New Relic, Postman
+
+**Methodologies**: Agile/Scrum, TDD, Microservices, RESTful Design
+
+---
+
+## EDUCATION
+
+**Bachelor of Science in Computer Science**  
+University of California, Berkeley | Berkeley, CA | May 2017  
+*Magna Cum Laude, GPA: 3.7/4.0*  
+*Relevant Coursework: Data Structures, Algorithms, Distributed Systems, Database Systems, Web Development*
+
+---
+
+## CERTIFICATIONS
+
+- **AWS Certified Solutions Architect - Associate** | Amazon Web Services | March 2023
+- **MongoDB Certified Developer** | MongoDB University | January 2022
+
+---
+
+## PROJECTS
+
+**Open Source Contributions**  
+*React, TypeScript, Open Source*
+
+- Active contributor to popular React component library (5,000+ GitHub stars)
+- Implemented 15+ features and resolved 30+ bugs, improving accessibility and performance
+- Participated in code reviews and community discussions, helping maintain library standards
+
+**Personal Finance Tracker** | [github.com/sarahchen/finance-tracker]  
+*React, Node.js, PostgreSQL, Plaid API*
+
+- Built full-stack personal finance application with bank account integration and automated categorization
+- Implemented data visualization dashboard showing spending trends and budget tracking
+- Deployed to production serving 500+ users with 4.8/5 star rating
+
+---
+
+## AWARDS & RECOGNITION
+
+- **Hackathon Winner** | TechCorp Internal Hackathon 2023 - Built AI-powered code review assistant
+- **Employee of the Quarter** | StartupXYZ Q3 2021 - Recognized for exceptional technical contribution and mentorship
+- **Dean's List** | UC Berkeley 2015-2017 - Maintained high academic standing throughout undergraduate
+
+---
+
+## ADDITIONAL INFORMATION
+
+**Languages**: English (Native), Mandarin (Fluent)
+
+**Speaking**: Guest speaker at React Summit 2023, presented "Scaling React Applications for Million-User Products"

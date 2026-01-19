@@ -1,0 +1,131 @@
+# Marcus Johnson
+
+**Seattle, WA** | **marcus.johnson@email.com** | **206-555-0198** | **linkedin.com/in/marcusjohnson**
+
+---
+
+## PROFESSIONAL SUMMARY
+
+Strategic product manager with 7+ years of experience leading cross-functional teams to deliver customer-centric products that drive revenue growth and user engagement. Expert in data-driven decision making, agile methodologies, and stakeholder management. Proven track record of launching products from 0-to-1 and scaling existing platforms to millions of users with measurable business impact.
+
+---
+
+## PROFESSIONAL EXPERIENCE
+
+### Senior Product Manager | CloudTech Solutions
+*March 2021 - Present | Seattle, WA*
+
+- Led product strategy and roadmap for enterprise SaaS platform serving 500+ B2B customers, growing ARR from $8M to $23M in 2.5 years through new feature launches and improved retention
+- Launched AI-powered analytics dashboard that increased user engagement by 67% and reduced churn from 8% to 4.5%, retaining $1.2M in annual recurring revenue
+- Spearheaded platform migration to mobile-first design, resulting in 150% increase in mobile MAU and 40% improvement in task completion rates
+- Managed cross-functional team of 12 (engineering, design, marketing) using agile methodologies, delivering 8 major product releases and 40+ feature enhancements on schedule
+- Conducted 100+ customer interviews and usability tests, translating insights into product requirements that improved NPS from 42 to 61
+- Developed pricing strategy for new enterprise tier, launching at $50K/year and acquiring 15 customers in first quarter, exceeding revenue targets by 125%
+
+**Key Metrics**: 188% ARR growth, 67% engagement increase, 43% churn reduction, NPS +19 points
+
+### Product Manager | E-Commerce Innovations Inc.
+*June 2018 - February 2021 | San Francisco, CA*
+
+- Owned product roadmap for personalization engine powering recommendations for 3M+ monthly active users, driving 28% increase in conversion rate and $12M in incremental revenue
+- Launched one-click checkout feature reducing cart abandonment by 35% and increasing completed purchases by 450K annually
+- Partnered with data science team to implement machine learning algorithms that improved recommendation relevance by 52%, measured through CTR and engagement metrics
+- Led A/B testing program running 50+ experiments annually, establishing data-driven culture and improving feature adoption by average of 23%
+- Collaborated with engineering to reduce page load time from 4.2s to 1.8s, improving SEO ranking and increasing organic traffic by 40%
+- Created product analytics dashboard tracking 25+ KPIs, enabling executive team to make informed strategic decisions
+
+**Key Metrics**: $12M revenue impact, 28% conversion increase, 35% reduced abandonment, 450K additional purchases
+
+### Associate Product Manager | StartupGrowth
+*January 2017 - May 2018 | San Francisco, CA*
+
+- Built customer onboarding flow from scratch, reducing time-to-value from 14 days to 3 days and increasing activation rate from 45% to 72%
+- Managed product backlog and sprint planning for team of 5 engineers, consistently delivering features that improved user satisfaction scores
+- Conducted competitive analysis and market research informing product strategy for new market segment, contributing to 200% revenue growth
+- Developed PRD templates and product processes adopted across company, improving team efficiency and cross-functional collaboration
+
+**Key Metrics**: 81% faster onboarding, 27-point activation increase, contributed to 200% revenue growth
+
+---
+
+## CORE COMPETENCIES
+
+**Product Strategy**: Roadmap Planning, Product Vision, Go-to-Market Strategy, Pricing Strategy, Competitive Analysis
+
+**Execution**: Agile/Scrum, Sprint Planning, Backlog Management, Stakeholder Management, Cross-functional Leadership
+
+**Analytics & Research**: Product Metrics, A/B Testing, User Research, Data Analysis, SQL, Google Analytics, Mixpanel
+
+**Technical**: API Integration, System Design, Technical Documentation, JIRA, Confluence, Figma, Product Analytics Tools
+
+**Business**: P&L Management, Revenue Growth, Customer Retention, Market Analysis, Business Case Development
+
+---
+
+## EDUCATION
+
+**Master of Business Administration (MBA)**  
+Stanford Graduate School of Business | Stanford, CA | June 2019  
+*Concentration: Product Management & Strategy*  
+*Arjay Miller Scholar (top 10% of class)*
+
+**Bachelor of Science in Computer Science**  
+University of Washington | Seattle, WA | May 2015  
+*Minor: Business Administration, GPA: 3.6/4.0*
+
+---
+
+## CERTIFICATIONS
+
+- **Certified Scrum Product Owner (CSPO)** | Scrum Alliance | 2020
+- **Product Management Certificate** | Product School | 2018
+- **Google Analytics Individual Qualification** | Google | 2021
+
+---
+
+## NOTABLE ACHIEVEMENTS
+
+**Product Launches**:
+- Successfully launched 3 products from 0-to-1, collectively generating $15M+ in annual revenue
+- Led 12+ major feature releases impacting millions of users with 95%+ on-time delivery rate
+
+**Business Impact**:
+- Drove $27M+ in cumulative revenue growth through product initiatives
+- Improved customer retention metrics by average of 35% across multiple products
+- Increased user engagement metrics (MAU, DAU, session duration) by average of 45%
+
+**Team Leadership**:
+- Managed cross-functional teams of up to 15 people (engineering, design, data science, marketing)
+- Mentored 4 associate product managers, 3 of whom were promoted to product manager roles
+
+**Industry Recognition**:
+- Featured speaker at ProductCon 2022: "Data-Driven Product Management at Scale"
+- Published article in Mind the Product: "From User Feedback to Product Features: A Framework"
+
+---
+
+## TECHNICAL SKILLS
+
+**Product Tools**: JIRA, Confluence, Aha!, ProductPlan, Figma, Miro, UserTesting
+
+**Analytics**: SQL, Google Analytics, Mixpanel, Amplitude, Tableau, Looker, Excel (Advanced)
+
+**Technical Understanding**: API Design, System Architecture, AWS, Agile/Scrum, Git basics
+
+**Research**: UserTesting.com, Dovetail, SurveyMonkey, Qualtrics, User Interviews
+
+---
+
+## SPEAKING & PUBLICATIONS
+
+- **Speaker** | ProductCon 2022 | "Data-Driven Product Management at Scale" | 500+ attendees
+- **Article** | Mind the Product | "From User Feedback to Product Features: A Framework" | 10K+ reads
+- **Panelist** | Women in Product Summit 2021 | "Building Products for Global Markets"
+
+---
+
+## ADDITIONAL INFORMATION
+
+**Languages**: English (Native), Spanish (Conversational)
+
+**Volunteer**: Product mentor at Reforge and Product School, helping aspiring PMs enter the field (2020-Present)
